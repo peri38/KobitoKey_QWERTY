@@ -3,6 +3,7 @@
 #include <dt-bindings/zmk/bt.h>
 #include <dt-bindings/zmk/keys.h>
 #include <dt-bindings/zmk/pointing.h>
+
 &mt {
     flavor = "balanced";
     quick-tap-ms = <0>;
@@ -94,10 +95,10 @@
         layer1 {
             label = "ARROW";
             bindings = <
-&kp ESCAPE  &trans          &kp UP_ARROW    &hankaku_kakko   &zenkaku_kagi         &kp LEFT_PARENTHESIS   &trans     &kp UP    &trans     &trans
-&mkp MB4    &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &mkp MB5              &kp RIGHT_PARENTHESIS  &kp LEFT   &kp DOWN  &kp RIGHT  &trans
-&trans      &trans          &trans          &trans           &kp RS(RG(NUMBER_4))  &kp ASTRK              &kp SLASH  &kp LBKT  &kp RBKT   &trans
-&trans      &trans          &trans          &trans           &trans                &trans                 &trans     &trans    &trans     &trans
+&kp ESCAPE  &trans          &kp UP_ARROW    &hankaku_kakko        &zenkaku_kagi             &kp LEFT_PARENTHESIS   &trans     &kp UP    &trans     &trans
+&mkp MB4    &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW       &mkp MB5                  &kp RIGHT_PARENTHESIS  &kp LEFT   &kp DOWN  &kp RIGHT  &trans
+&trans      &trans          &trans          &kp RS(RG(NUMBER_4))  &kp RS(RG(LC(NUMBER_4)))  &kp ASTRK              &kp SLASH  &kp LBKT  &kp RBKT   &trans
+&trans      &trans          &trans          &trans                &trans                    &trans                 &trans     &trans    &trans     &trans
             >;
         };
 
